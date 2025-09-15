@@ -1,0 +1,37 @@
+.todoForm{
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 40px;
+    width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+}
+
+.modernInput{
+    width: 100%;
+    display: block;
+    border: none;
+    padding: 8px;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.modernInput:focus{
+    outline: none;
+}
+
+.modernBtn{
+    background-color: cadetblue;
+    padding: 12px 14px;
+    border-radius: 4px;
+    display: inline-block;
+    border: none;
+    color: white;
+    font-size: 1.25rem;
+}
+
+.modernBtn:hover{
+    cursor: pointer;
+}
